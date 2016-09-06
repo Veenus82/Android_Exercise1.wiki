@@ -8,4 +8,8 @@ Screenshots:
 
 ![Portrait, red, fi](https://github.com/Veenus82/Android_Exercise1/blob/master/screenshots/Hello_Android_Port_Red_Fi.PNG)
 
+![Portrait, red, eng](https://github.com/Veenus82/Android_Exercise1/blob/master/screenshots/Hello_Android_Port_Red_Eng.PNG)
+
+
+
 
